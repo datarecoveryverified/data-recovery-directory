@@ -260,8 +260,7 @@ button { cursor: pointer; font-family: inherit; }
   gap: 40px;
   margin-bottom: 48px;
 }
-.footer-brand { color: white; font-size: 17px; font-weight: 700; margin-bottom: 12px; }
-.footer-brand span { color: var(--gold); }
+.footer-logo-img { height: 44px; width: auto; object-fit: contain; filter: brightness(1.08); margin-bottom: 16px; display: block; }
 .footer-desc { font-size: 14px; line-height: 1.7; }
 .footer-col h4 { color: white; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 16px; }
 .footer-col ul { list-style: none; }

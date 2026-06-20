@@ -3,10 +3,12 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <div class="footer-brand">DataRecovery<span>.Directory</span></div>
+          <div class="footer-logo-wrap">
+            <img src="/logo.jpg" alt="DataRecoveryVerified" class="footer-logo-img" />
+          </div>
           <p class="footer-desc">
-            The #1 directory for verified data recovery specialists nationwide.
-            We help consumers and businesses find trusted, certified labs — and expose those that fall short.
+            The trusted directory for verified data recovery specialists nationwide.
+            We help consumers and businesses find certified labs — and hold those that fall short accountable.
           </p>
           <div style="margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
             <span class="badge badge-lab">Data Recovery Lab</span>
@@ -46,7 +48,7 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© {{ new Date().getFullYear() }} DataRecovery.Directory. All rights reserved.</span>
+        <span>© {{ new Date().getFullYear() }} DataRecoveryVerified. All rights reserved.</span>
         <span>Privacy Policy · Terms of Service · Editorial Policy</span>
       </div>
     </div>

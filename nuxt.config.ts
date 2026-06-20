@@ -4,13 +4,13 @@ export default defineNuxtConfig({
   ssr: true,
   app: {
     head: {
-      title: 'DataRecovery.Directory — Find Certified Data Recovery Labs Near You',
+      title: 'DataRecoveryVerified — Trusted Data Recovery Experts',
       meta: [
         { charset: 'utf-8' },
         { name: 'viewport', content: 'width=device-width, initial-scale=1' },
         {
           name: 'description',
-          content: 'The #1 directory for verified data recovery labs and specialists. Find trusted companies near you — filtered by device type, turnaround, price, and certifications.'
+          content: 'DataRecoveryVerified is the trusted directory for certified data recovery specialists nationwide. Find verified labs near you — filtered by device type, turnaround, price, and certifications.'
         }
       ],
       link: [

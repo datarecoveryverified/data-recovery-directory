@@ -156,7 +156,7 @@
 <script setup lang="ts">
 import { mockListings } from '~/data/mockListings'
 
-useHead({ title: 'DataRecovery.Directory — Find Certified Data Recovery Labs Near You' })
+useHead({ title: 'DataRecoveryVerified — Trusted Data Recovery Experts' })
 
 const router = useRouter()
 const searchLocation = ref('')
